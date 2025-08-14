@@ -1,0 +1,250 @@
+apiVersion: v1
+entries:
+  sensai:
+  - apiVersion: v2
+    appVersion: 5.3.0.20250804090609
+    created: "2025-08-14T17:56:35.053564+05:30"
+    dependencies:
+    - condition: global.cerebro-dashboards-service.enabled
+      name: cerebro-dashboards-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.cerebro-dashboards-service.enabled
+      name: dashboards-periods
+      repository: ""
+      version: 0.1.0
+    - condition: global.cube-builder.enabled
+      name: cube-builder
+      repository: ""
+      version: 0.1.0
+    - condition: global.druid.enabled
+      name: druid
+      repository: ""
+      version: 0.3.0
+    - condition: global.druid.enabled
+      name: druid-authentication
+      repository: ""
+      version: 0.1.0
+    - condition: global.zookeeper.enabled
+      name: zookeeper
+      repository: ""
+      version: 0.1.0
+    - condition: global.strimzi.enabled
+      name: strimzi
+      repository: ""
+      version: 0.1.0
+    - condition: global.ui-export-service.enabled
+      name: ui-export-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.internal-shell-mfe.enabled
+      name: internal-shell-mfe
+      repository: ""
+      version: 0.1.0
+    - condition: global.query-enrichment-proxy.enabled
+      name: query-enrichment-proxy
+      repository: ""
+      version: 0.1.0
+    - condition: global.redundancy.enabled
+      name: ssh-tunnel
+      repository: ""
+      version: 0.1.0
+    - condition: global.nifi.enabled
+      name: nifi
+      repository: ""
+      version: 0.1.0
+    - condition: global.nifi.enabled
+      name: nifi-authentication
+      repository: ""
+      version: 0.1.0
+    - condition: global.caseService.enabled
+      name: case-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.caseServiceSchedule.enabled
+      name: case-service-schedule
+      repository: ""
+      version: 0.1.0
+    - condition: global.caseRecurrencyService.enabled
+      name: case-recurrency-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.anomalyPostprocessService.enabled
+      name: anomaly-postprocess-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.openstreetmap.enabled
+      name: openstreetmap
+      repository: ""
+      version: 0.1.0
+    - condition: global.record-stitching.enabled
+      name: record-stitching
+      repository: ""
+      version: 0.1.0
+    - condition: global.active-testing-data-generator.enabled
+      name: active-testing-data-generator
+      repository: ""
+      version: 0.1.0
+    - condition: global.configuration-resources-service.enabled
+      name: configuration-resources-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.kafbat-ui.enabled
+      name: kafbat-ui
+      repository: ""
+      version: 0.1.0
+    - condition: global.anomaly-detection-dashboards.enabled
+      name: anomaly-detection-dashboards
+      repository: ""
+      version: 0.1.0
+    - condition: global.api-gateway.enabled
+      name: api-gateway
+      repository: ""
+      version: 0.1.0
+    - condition: global.cerebro-ui-mfe.enabled
+      name: cerebro-ui-mfe
+      repository: ""
+      version: 0.1.0
+    - condition: global.amt.drilldown.enabled
+      name: drill-down-service
+      repository: oci://registry.gitlab.com/exfo/products/asa/sensai/amt/drill-down/drill-down-service
+      version: 1.5.0
+    - condition: global.monitoring.enabled
+      name: grafana-dashboards-platform-harmony
+      repository: oci://registry.gitlab.com/exfo/products/asa/sensai/core/observability/grafana-dashboards-platform
+      version: 2.7.0
+    - condition: global.jupyterlab.enabled
+      name: jupyterlab
+      repository: ""
+      version: 0.1.0
+    - condition: global.jupyterlab.enabled
+      name: jupyterlab-authentication
+      repository: ""
+      version: 0.1.0
+    - condition: global.smart-query-service.enabled
+      name: smart-query-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.smart-query-service-starrocks.enabled
+      name: smart-query-service-starrocks
+      repository: ""
+      version: 0.1.0
+    - condition: global.smart-jobs-service.enabled
+      name: smart-jobs-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.cerebro-job-service.enabled
+      name: cerebro-job-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.xfnCertManager.enabled
+      name: xfn-cert-manager
+      repository: oci://registry.gitlab.com/exfo/products/foundations/releases/curated-components-registry/helm
+      version: 3.4.0
+    - condition: global.dashboards-mfe.enabled
+      name: dashboards-mfe
+      repository: ""
+      version: 0.1.0
+    - condition: global.reloader.enabled
+      name: reloader
+      repository: https://stakater.github.io/stakater-charts
+      version: 2.1.4
+    - condition: global.fidelius.enabled
+      name: fidelius
+      repository: oci://registry.gitlab.com/exfo/products/asa/ip/cloud/services/fidelius/helm
+      version: 0.7.1
+    - condition: global.online-help.enabled
+      name: online-help
+      repository: ""
+      version: 0.1.0
+    - condition: global.health-monitor.enabled
+      name: health-monitor
+      repository: ""
+      version: 0.1.0
+    - condition: global.configuration-mfe.enabled
+      name: configuration-mfe
+      repository: ""
+      version: 0.1.0
+    - condition: global.starrocks.enabled
+      name: starrocks
+      repository: oci://registry.gitlab.com/exfo/products/asa/sensai/core/storage/starrocks
+      version: 2.8.0
+    - condition: global.starrocks.enabled
+      name: starrocks-authentication
+      repository: ""
+      version: 0.1.0
+    - condition: global.shell-mfe.enabled
+      name: shell-mfe
+      repository: ""
+      version: 0.1.0
+    - condition: global.reveal.enabled
+      name: decoding-proxy
+      repository: ""
+      version: 0.1.0
+    - condition: global.cloudnative-pg.enabled
+      name: cloudnative-pg
+      repository: ""
+      version: 0.1.0
+    - condition: global.reveal.enabled
+      name: decoder-api
+      repository: oci://registry.gitlab.com/exfo/products/asa/sensai/core/recordviewer/decoder-api
+      version: 1.1.0
+    - condition: global.dbeaver.enabled
+      name: dbeaver
+      repository: ""
+      version: 0.1.0
+    - condition: global.dbeaver.enabled
+      name: dbeaver-authentication
+      repository: ""
+      version: 0.1.0
+    - condition: global.user-management-mfe.enabled
+      name: user-management-mfe
+      repository: ""
+      version: 0.1.0
+    - condition: global.monitoring.enabled
+      name: monitoring
+      repository: ""
+      version: 25.5.3
+    - condition: global.monitoring.enabled
+      name: harmony-monitoring-config-sync
+      repository: ""
+      version: 0.1.0
+    - condition: global.ip-monitoring-core.enabled
+      name: ip-monitoring-core
+      repository: ""
+      version: 1.1.0
+    - condition: global.keycloak.enabled
+      name: keycloak
+      repository: ""
+      version: 0.1.0
+    - condition: global.launchpad-iam-service.enabled
+      name: launchpad-iam-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.launchpad-applications-service.enabled
+      name: launchpad-applications-service
+      repository: ""
+      version: 0.1.0
+    - condition: global.oidc-display-tokens.enabled
+      name: oidc-display-tokens
+      repository: ""
+      version: 0.1.0
+    - condition: global.worx-authentication.enabled
+      name: worx-authentication
+      repository: oci://registry.gitlab.com/exfo/products/asa/sensai/core/ip-monitoring/worx-authentication
+      version: 0.1.3
+    - condition: global.seaweedfs.enabled
+      name: seaweedfs
+      repository: oci://registry.gitlab.com/exfo/products/asa/sensai/research/seaweedfs
+      version: 4.0.388
+    - condition: global.external-docs.enabled
+      name: external-docs
+      repository: ""
+      version: 0.1.0
+    description: Anomaly detection and Alerting solution
+    digest: 5d7174c8b2c225afd9ab52fc127f06346a3239a8d1c83dc580bcb5d428a141c5
+    name: sensai
+    urls:
+    - https://github.com/rafay-vivek/helm-repository.git/asaplatform-5.3.0.tgz
+    version: 5.3.0
+generated: "2025-08-14T17:56:34.955502+05:30"
